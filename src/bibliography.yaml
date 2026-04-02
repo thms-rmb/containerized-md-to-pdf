@@ -1,0 +1,7 @@
+references:
+  - id: gfm
+    type: webpage
+    title: GitHub Flavored Markdown Spec
+    issued:
+      raw: "2019-04-06"
+    URL: https://github.github.com/gfm/
